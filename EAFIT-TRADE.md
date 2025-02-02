@@ -1,31 +1,31 @@
 # EAFIT TRADE - Functional Requirements (MCSWM)
 
-## Mandatory (Obligatorios)  
-1. **Registro de usuarios**: Permitir que estudiantes, profesores y empleados se registren en la aplicación.  
-2. **Inicio de sesión y autenticación**: Acceso mediante correo institucional o redes sociales.  
-3. **Gestión de perfil único**: Todos los usuarios tienen un solo perfil, pudiendo agregar productos si desean vender.  
-4. **Personalización de perfil**: Los usuarios pueden editar su información, foto de perfil y preferencias.  
-5. **Añadir productos**: Cualquier usuario puede listar productos o servicios con nombre, precio, descripción e imágenes.  
-6. **Editar productos**: Posibilidad de modificar los detalles de los productos listados.  
-7. **Eliminar productos**: Opción para eliminar productos cuando ya no estén disponibles.  
-8. **Búsqueda avanzada**: Los usuarios pueden buscar productos o servicios mediante palabras clave.  
+## Mandatory  
+1. **User Registration**: Allow students, professors, and staff to register in the application.  
+2. **Login and Authentication**: Access via institutional email or social media.  
+3. **Single Profile Management**: All users have a single profile, with the option to add products if they wish to sell.  
+4. **Profile Customization**: Users can edit their information, profile picture, and preferences.  
+5. **Add Products**: Any user can list products or services with a name, price, description, and images.  
+6. **Edit Products**: Ability to modify the details of listed products.  
+7. **Delete Products**: Option to remove products when they are no longer available.  
+8. **Advanced Search**: Users can search for products or services using keywords.  
 
-## Conditional (Condicionales)  
-9. **Filtros y categorización**: Posibilidad de filtrar productos por categoría, ubicación y precio.  
-10. **Visualización de perfiles**: Cada usuario tiene una página con su información y productos listados (si aplica).  
-11. **Comentarios en productos**: Los usuarios pueden dejar opiniones sobre los productos.  
-12. **Calificación de productos**: Sistema de estrellas para evaluar productos.  
+## Conditional  
+9. **Filters and Categorization**: Ability to filter products by category, location, and price.  
+10. **Profile Visualization**: Each user has a page displaying their information and listed products (if applicable).  
+11. **Product Comments**: Users can leave reviews on products.  
+12. **Product Ratings**: Star rating system to evaluate products.  
 
-## Standard (Estándar)  
-13. **Lista de favoritos**: Posibilidad de guardar productos para acceder fácilmente a ellos después.  
-14. **Gráfica de productos vendidos**: Estadísticas personales sobre el desempeño en ventas (si el usuario vende).  
-15. **Gráfica de visualizaciones de perfil**: Métricas sobre cuántas veces ha sido visitado un perfil.  
-16. **Notificaciones y alertas**: Avisos sobre productos nuevos, comentarios o actividad relevante.  
-17. **Chat o contacto directo**: Los usuarios pueden contactar a otros vendedores mediante la aplicación.  
+## Standard  
+13. **Favorites List**: Ability to save products for easy access later.  
+14. **Sales Performance Chart**: Personal statistics on sales performance (if the user sells).  
+15. **Profile View Chart**: Metrics on how many times a profile has been visited.  
+16. **Notifications and Alerts**: Alerts about new products, comments, or relevant activity.  
+17. **Chat or Direct Contact**: Users can contact other sellers through the application.  
 
-## Wishful (Deseables)  
-18. **Modo Administrador**: Panel para gestionar usuarios, productos y reportes de actividad.  
-19. **Sistema de denuncias y moderación**: Opción para reportar contenido inapropiado o productos fraudulentos.  
+## Wishful  
+18. **Admin Mode**: Panel to manage users, products, and activity reports.  
+19. **Reporting and Moderation System**: Option to report inappropriate content or fraudulent products.  
 
-## Miracle (Innovadores o Futuristas)  
-20. **Historial de navegación y compras**: Los usuarios pueden ver productos visitados recientemente.  
+## Miracle  
+20. **Browsing and Purchase History**: Users can view recently visited products.  
