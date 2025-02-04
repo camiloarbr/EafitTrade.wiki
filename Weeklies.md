@@ -7,6 +7,7 @@
 ***
 
 ### Week 1 ### 
+<details>
 <summary>
 ## Juan Manuel Zapata ## 
 1. Last week we separated the work for everyone via whatsapp and i did the domain model.
