@@ -26,3 +26,12 @@
 3. The main obstacle is learning Django and understanding how to properly structure and handle relational tables.  
 
 </details>  
+<summary> Jesús David Gómez Ávila </summary>  
+
+1. Last week, we divided the work among everyone via WhatsApp, and I started working on the Deliverable 1.  
+
+2. This week, I'll be looking how to manage relational tables in Django.
+
+3. I haven't learned to use django yet, so is something I have to work on
+
+</details>  
