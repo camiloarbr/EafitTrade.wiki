@@ -2,9 +2,9 @@
 2. What will you do this week?
 3. Is there any obstacle?
 
-*### Week 1 ### 
+### Week 1 ### 
 
-*## Juan Manuel Zapata ## 
-*1. Last week we separated the work for everyone via whatsapp and i did the domain model.
-*2. This week im going to keep an eye on and catch up on managing github
-*3. I still have no idea of using Django, i have to learn about it
+## Juan Manuel Zapata ## 
+1. Last week we separated the work for everyone via whatsapp and i did the domain model.
+2. This week im going to keep an eye on and catch up on managing github
+3. I still have no idea of using Django, i have to learn about it
