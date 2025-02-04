@@ -9,6 +9,7 @@
 ### Week 1 ### 
 
 <details>
+
 1. Last week we separated the work for everyone via whatsapp and i did the domain model
 
 1. This week im going to keep an eye on and catch up on managing github
