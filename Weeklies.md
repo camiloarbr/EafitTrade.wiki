@@ -1,5 +1,10 @@
 ### Week 1 ###  
 
+#### Questions:  
+1. What did you do last week?  
+2. What will you do this week?  
+3. Is there any obstacle?  
+
 <details>  
 <summary> Juan Manuel Zapata </summary>  
 
