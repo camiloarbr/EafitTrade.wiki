@@ -1,19 +1,23 @@
+### Week 1 ###  
 
+<details>  
+<summary> Juan Manuel Zapata </summary>  
 
-1. What did you do last week?
-2. What will you do this week?
-3. Is there any obstacle?
+1. Last week, we divided the work among everyone via WhatsApp, and I worked on the domain model.  
 
-***
+2. This week, I'm going to focus on managing GitHub and catching up on any pending tasks.  
 
-### Week 1 ### 
+3. My main obstacle is that I still have no idea how to use Django, so I need to learn about it.  
 
-<details>
+</details>  
 
-1. Last week we separated the work for everyone via whatsapp and i did the domain model
+<details>  
+<summary> Camilo Arbeláez Restrepo </summary>  
 
-1. This week im going to keep an eye on and catch up on managing github
+1. Last week, we divided the work among everyone via WhatsApp, and I worked on the product vision board and outlined 20 key requirements or features.  
 
-1. I still have no idea of using Django, i have to learn about it
-<summary> Juan Manuel Zapata
-</summary>
+2. This week, I'll be looking into how to manage relational tables in Django and figuring out how to integrate them correctly.  
+
+3. The main obstacle is learning Django and understanding how to properly structure and handle relational tables.  
+
+</details>  
