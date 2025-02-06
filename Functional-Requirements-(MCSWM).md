@@ -27,4 +27,6 @@
 18. **Admin Mode**: Panel to manage users, products, and activity reports.  
 19. **Reporting and Moderation System**: Option to report inappropriate content or fraudulent products.  
 20. **Browsing and Purchase History**: Users can view recently visited products.  
-  
+ 
+
+
