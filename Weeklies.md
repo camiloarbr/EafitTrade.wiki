@@ -3,8 +3,6 @@
 <details>
 <summary>Week 1</summary>
 
-### week1 :
-
 1. What did you do last week?
 2. What will you do this week?
 3. Are there any obstacles?
@@ -40,7 +38,6 @@
 <details>
 <summary>Week 2</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -77,7 +74,6 @@
 <details>
 <summary>Week 3</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -114,7 +110,6 @@
 <details>
 <summary>Week 4</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -151,7 +146,6 @@
 <details>
 <summary>Week 5</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -188,7 +182,6 @@
 <details>
 <summary>Week 6</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -225,7 +218,6 @@
 <details>
 <summary>Week 7</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -262,7 +254,6 @@
 <details>
 <summary>Week 8</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -299,7 +290,6 @@
 <details>
 <summary>Week 9</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -336,7 +326,6 @@
 <details>
 <summary>Week 10</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -373,7 +362,6 @@
 <details>
 <summary>Week 11</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -410,7 +398,6 @@
 <details>
 <summary>Week 12</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -439,7 +426,6 @@
 <details>
 <summary>Week 13</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -468,7 +454,6 @@
 <details>
 <summary>Week 14</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -495,7 +480,6 @@
 <details>
 <summary>Week 15</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
@@ -524,7 +508,6 @@
 <details>
 <summary>Week 16</summary>
 
-#### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
