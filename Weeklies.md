@@ -1,11 +1,9 @@
 ### Weekly Team Updates
 
-This document tracks our weekly progress on the project. Each week has a section with questions for each team member. Use the `<details>` and `<summary>` tags to collapse/expand each person's updates, saving space on the page.
-
 <details>
 <summary>Week 1</summary>
 
-#### Questions:
+### Questions:
 
 1. What did you do last week?
 2. What will you do this week?
