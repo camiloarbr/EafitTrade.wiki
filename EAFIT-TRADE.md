@@ -1,16 +1,16 @@
 # EAFIT TRADE - Functional Requirements (MCSWM)
 
 ## Mandatory  
-1. **User Registration**: Allow students, professors, and staff to register in the application.  
-2. **Login and Authentication**: Access via institutional email or social media.  
-3. **Single Profile Management**: All users have a single profile, with the option to add products if they wish to sell.  
-4. **Profile Customization**: Users can edit their information, profile picture, and preferences.  
-5. **Add Products**: Any user can list products or services with a name, price, description, and images.  
-6. **Edit Products**: Ability to modify the details of listed products.  
-7. **Delete Products**: Option to remove products when they are no longer available.  
-8. **Advanced Search**: Users can search for products or services using keywords.  
+1. **Single Profile Management**: All users have a single profile, with the option to add products if they wish to sell.  
+2. **Profile Customization**: Users can edit their information, profile picture, and preferences.  
+3. **Add Products**: Any user can list products or services with a name, price, description, and images.  
+4. **Edit Products**: Ability to modify the details of listed products.  
+5. **Delete Products**: Option to remove products when they are no longer available.  
+6. **Advanced Search**: Users can search for products or services using keywords.  
 
 ## Conditional  
+7. **User Registration**: Allow students, professors, and staff to register in the application.  
+8. **Login and Authentication**: Access via institutional email or social media.  
 9. **Filters and Categorization**: Ability to filter products by category, location, and price.  
 10. **Profile Visualization**: Each user has a page displaying their information and listed products (if applicable).  
 11. **Product Comments**: Users can leave reviews on products.  
