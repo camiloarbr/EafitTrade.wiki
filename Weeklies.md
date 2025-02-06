@@ -46,9 +46,9 @@
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1.  Last week we divided the requeriments specification and I did half of it
+2.  This week im going to advance in the proyect using the new knowledge i earned from the class workshop
+3.  With the class workshop all my doubts cleared, im prettty confident about the realization of sprint 1
 
 </details>
 
