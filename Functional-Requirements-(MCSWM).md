@@ -29,13 +29,13 @@
 20. **Browsing and Purchase History**: Users can view recently visited products.  
  
 # EAFIT TRADE - Functional Requirements Specifications (MCSWM)
-1.The System shall provide the user with the ability to create a profile and the user shall be able to see it
-2.The System shall provide the user with the ability to edit the profile and the user shall be able to see the changes
-3.The System shall provide the user with the ability to add a product with its description, price and photo also it shall see it in its profile 
-4.The system shall provide the user with the ability to edit a product and see the changes in the product description
-5.The system shall provide the user with the ability to delete a product so nobody can still see it in the profile
-6.The system shall provide the user with the ability to search a product using keywords
-7.The system should provide the user with the ability to register an account in the app with less than 5 steps
-8.The system should provide the user with the ability to login in the app with institutional email or social media
-9.The system should provide the user with the ability to filter all the products by category, location, and price.
-10.The system should show all the profiles to the other users
+1. The System shall provide the user with the ability to create a profile and the user shall be able to see it
+2. The System shall provide the user with the ability to edit the profile and the user shall be able to see the changes
+3. The System shall provide the user with the ability to add a product with its description, price and photo also it shall see it in its profile 
+4. The system shall provide the user with the ability to edit a product and see the changes in the product description
+5. The system shall provide the user with the ability to delete a product so nobody can still see it in the profile
+6. The system shall provide the user with the ability to search a product using keywords
+7. The system should provide the user with the ability to register an account in the app with less than 5 steps
+8. The system should provide the user with the ability to login in the app with institutional email or social media
+9. The system should provide the user with the ability to filter all the products by category, location, and price.
+10. The system should show all the profiles to the other users
