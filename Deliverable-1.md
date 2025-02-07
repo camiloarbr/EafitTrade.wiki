@@ -77,7 +77,7 @@ The team plans to gather feedback from students and potential users to improve t
 ### **GEMINI API**  
 🔗 [Gemini API Documentation](https://ai.google.dev/pricing)  
 
-### 3.2 Functions  
+## 3.2 Functions  
  
 - **FN-01** The system shall provide the user with the ability to create a profile and view it.  
 - **FN-02** The system shall provide the user with the ability to edit their profile and see the changes.  
