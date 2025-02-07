@@ -55,9 +55,9 @@
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. Last week, I created Sprint 1 in the backlog and divided the work among the team members
+2. This week, I am going to start coding the project.
+3. I'm having difficulties understanding some of the technologies we are trying to use.
 
 </details>
 
