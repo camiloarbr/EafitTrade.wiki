@@ -64,9 +64,9 @@
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. Last week i worked on Deliverable 1   
+2. I will start working on indicator 3 of deliverable 1, and I will also look for tools that will facilitate the process of carrying out our project.
+3. I still having some difficulties with Django but with the workshop and some videos that I will watch, I know that I will solve it
 
 </details>
 </details>
