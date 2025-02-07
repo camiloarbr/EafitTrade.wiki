@@ -66,6 +66,10 @@ Technologies used include:
 
 The team plans to gather feedback from students and potential users to improve the platform in future iterations.
 
+---
+
+# **3. Specific Requirements**  
+
 ## **3.1 External Interfaces**  
 
 **EAFIT TRADE** integrará **Google’s Gemini AI** para ofrecer recomendaciones personalizadas y asistencia en la plataforma. Basado en el comportamiento de búsqueda e historial de interacciones, el sistema generará sugerencias relevantes y adaptadas a cada usuario. La comunicación con la API se realizará mediante métodos RESTful (GET, POST) en formato JSON, con respuestas en menos de 2 segundos para garantizar una experiencia fluida.  
