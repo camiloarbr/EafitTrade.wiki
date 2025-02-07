@@ -76,3 +76,26 @@ The team plans to gather feedback from students and potential users to improve t
 
 ### **GEMINI API**  
 🔗 [Gemini API Documentation](https://ai.google.dev/pricing)  
+
+### 3.2 Functions  
+ 
+- **FN-01** The system shall provide the user with the ability to create a profile and view it.  
+- **FN-02** The system shall provide the user with the ability to edit their profile and see the changes.  
+- **FN-03** The system shall allow the user to add a product with its description, price, and photo, and it shall be visible in their profile.  
+- **FN-04** The system shall allow the user to edit a product and see the changes in the product description.  
+- **FN-05** The system shall allow the user to delete a product so that it is no longer visible in their profile.  
+- **FN-06** The system shall allow the user to search for a product using keywords.  
+- **FN-07** The system should allow the user to register an account in the application in less than 5 steps.  
+- **FN-08** The system should allow the user to log in to the application using their institutional email or social media.  
+- **FN-09** The system should allow the user to filter all products by category, location, and price.  
+- **FN-10** The system should display all user profiles to other users.  
+- **FN-11** The system should allow users to leave reviews on products.  
+- **FN-12** The system should allow users to rate products using a star rating system.  
+- **FN-13** The system could allow users to save products to a favorites list for easy access later.  
+- **FN-14** The system could provide personal statistics on sales performance if the user sells products.  
+- **FN-15** The system could display metrics on how many times a user profile has been visited.  
+- **FN-16** The system could send notifications and alerts about new products, comments, or relevant activities.  
+- **FN-17** The system could allow users to contact sellers directly through the application.  
+- **FN-18** The system could provide a browsing and purchase history so users can review recently visited products.  
+- **FN-19** The system could allow administrators to moderate and remove reported fraudulent or inappropriate products.  
+- **FN-20** The system could generate activity and purchase trend reports to help users improve their sales.
