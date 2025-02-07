@@ -41,7 +41,7 @@ The product is intended for students, professors, and employees of EAFIT Univers
 
 - **Verification System:** Initially, user verification will be limited to email authentication.
 - **Payment Integration:** Transactions will need to be completed outside the platform as no payment gateway is integrated in this phase.
-- **User Support:** Customer support will be limited to a **knowledge base and community-driven assistance** until further iterations.
+- **User Support:** Customer support will be limited to a knowledge base and community-driven assistance until further iterations.
 
 ## 1.4 Definitions
 
