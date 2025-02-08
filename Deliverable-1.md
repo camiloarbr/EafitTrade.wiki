@@ -99,3 +99,32 @@ The team plans to gather feedback from students and potential users to improve t
 - **FN-18** The system could provide a browsing and purchase history so users can review recently visited products.  
 - **FN-19** The system could allow administrators to moderate and remove reported fraudulent or inappropriate products.  
 - **FN-20** The system could generate activity and purchase trend reports to help users improve their sales.
+
+## 3.3 Usability Requirements
+
+- **US-01** - The web application shall maintain a consistent visual structure across all sections, using the same color palette and style.  
+- **US-02** - The web application shall load quickly on any device with a stable internet connection.  
+- **US-03** - The web application should provide clear feedback when actions such as adding or deleting a product are performed to confirm that the action was successful.  
+- **US-04** - The web application should handle errors by providing clear and useful error messages to guide the user.  
+- **US-05** - The web application should allow users to publish a product in less than 2 seconds under normal load conditions.  
+
+---
+
+## 3.4 Performance Requirements
+
+- **PF-01** - The web application shall load the home page within 3 seconds after login, displaying all available products.  
+- **PF-02** - The web application shall save a product into the database within 2 seconds under normal conditions.  
+- **PF-03** - The web application shall optimize database queries to retrieve product information within 500 milliseconds, ensuring fast response times.  
+- **PF-04** - The web application shall support concurrent processing of at least 50 product creation/edition/deletion requests per second, ensuring scalability under high interaction.  
+- **PF-05** - The web application shall maintain server response times below 1 second for 90% of requests, optimizing the overall user experience.  
+
+---
+
+## 3.5 Logical Database Requirements
+
+- **DB-01** - The User entity must be related to the Product entity in a one-to-many relationship, as a user can list multiple products.  
+- **DB-02** - The Product entity must include attributes such as name, description, price, images, and availability status to ensure accessibility of information.  
+- **DB-03** - The database must be optimized to handle a high volume of activity in the product table without affecting performance.  
+- **DB-04** - Users must be able to access their product posting and sales history at any time to facilitate transaction management.  
+- **DB-05** - Users will be limited to publishing up to 50 active products simultaneously in the first version of the platform, ensuring efficient database management.  
+
