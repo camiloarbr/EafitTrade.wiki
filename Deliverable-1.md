@@ -1,5 +1,7 @@
 # Introduction
 
+--- 
+
 ## 1.1 Purpose
 
 EAFIT TRADE is a platform designed to facilitate the buying and selling of products within the university community. Our software enables users (both buyers and sellers) to efficiently post, search, and rate products, promoting local commerce within EAFIT University.
@@ -108,8 +110,6 @@ The team plans to gather feedback from students and potential users to improve t
 - **US-04** - The web application should handle errors by providing clear and useful error messages to guide the user.  
 - **US-05** - The web application should allow users to publish a product in less than 2 seconds under normal load conditions.  
 
----
-
 ## 3.4 Performance Requirements
 
 - **PF-01** - The web application shall load the home page within 3 seconds after login, displaying all available products.  
@@ -117,8 +117,6 @@ The team plans to gather feedback from students and potential users to improve t
 - **PF-03** - The web application shall optimize database queries to retrieve product information within 500 milliseconds, ensuring fast response times.  
 - **PF-04** - The web application shall support concurrent processing of at least 50 product creation/edition/deletion requests per second, ensuring scalability under high interaction.  
 - **PF-05** - The web application shall maintain server response times below 1 second for 90% of requests, optimizing the overall user experience.  
-
----
 
 ## 3.5 Logical Database Requirements
 
