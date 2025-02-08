@@ -126,7 +126,7 @@ The team plans to gather feedback from students and potential users to improve t
 - **DB-04** - Users must be able to access their product posting and sales history at any time to facilitate transaction management.  
 - **DB-05** - Users will be limited to publishing up to 50 active products simultaneously in the first version of the platform, ensuring efficient database management.  
 
-### 3.6 Design Constraints
+## 3.6 Design Constraints
 
 EAFIT TRADE is a web-based platform, meaning it must be fully responsive for both desktop and mobile devices. The latest versions of technologies like React, Tailwind CSS, Django REST Framework, and SQLite will be used to ensure security and maintainability. However, older versions may be retained to avoid excessive reprogramming. Project limitations in time and expertise will be considered, prioritizing essential features like product management, user authentication, and AI recommendations. Complex implementations outside the core functionality will only be addressed once the system's foundation is stable.
 
