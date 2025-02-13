@@ -1,25 +1,9 @@
 # EAFIT TRADE: A University Marketplace
 
-## A Secure and Efficient Platform for the University Community
+Imagine a platform where students and professors at your university can buy and sell products easily and securely. Our application, EAFIT TRADE, is an online catalog where sellers can showcase their products, and buyers can find what they need.
 
-EAFIT TRADE is an online catalog where students and professors can buy and sell products easily and securely. Sellers can showcase their products, while buyers can quickly and reliably find what they need.
+But why is it so important to have an online marketplace within the university? The answer is simple: the university community is a captive and dynamic market with specific needs that are not always effectively met.
 
-## Why is an Online Marketplace Important Within the University?
+Students and professors are constantly looking for products and services to help them study, work, and enjoy their free time. However, they often face the inconvenience of having to search outside the campus, wasting time and money on transportation, or risking buying online without knowing if the product is of good quality.
 
-The university community is a dynamic market with specific needs that are not always effectively met.
-
-Students and professors are constantly looking for products and services to study, work, and enjoy their free time. However, they face challenges such as:
-
-- Having to search for products outside the campus, spending time and money on transportation.
-- The uncertainty of buying online without a quality guarantee.
-- The lack of a secure space to carry out transactions within the university.
-
-## How Does EAFIT TRADE Solve These Problems?
-
-Our platform provides a secure and efficient solution by allowing:
-
-✅ University community sellers to easily list their products.  
-✅ Buyers to find what they need quickly and conveniently.  
-✅ Transactions to take place within a trusted and accessible environment.  
-
-EAFIT TRADE optimiza el comercio dentro de la universidad, facilitando el intercambio de bienes y servicios en un espacio diseñado para la comunidad académica.
+EAFIT TRADE solves these problems in an innovative way. Our platform allows university community sellers to showcase their products easily and securely, and buyers to find what they need quickly and conveniently.
