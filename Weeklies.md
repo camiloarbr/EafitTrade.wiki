@@ -82,9 +82,9 @@
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. I did the domain model and the organization of the backlog
+2. Im going to search further about how to make the functionalities of the proyect
+3. All the work has been developing well
 
 </details>
 
