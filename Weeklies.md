@@ -91,8 +91,8 @@
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
+1. 
+2. 
 3.  
 
 </details>
@@ -100,9 +100,9 @@
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. I finished all the indicators for Deliverable 1; the only thing left is the video.
+2. I need to give Deliverable 1 a more visually appealing format to make it easier to convey the information, and I will start working on the front end of Sprint 1.  
+3. I have very little knowledge of Tailwind, but I know I will learn a lot once I start using it for the project.
 
 </details>
 </details>
