@@ -91,9 +91,9 @@
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1. 
-2. 
-3.  
+1. I completed sprint 1 of the project.
+2. I'm going to research how to use Tailwind CSS and APIs to enhance the user experience. 
+3. The Django REST Framework is challenging.
 
 </details>
 
