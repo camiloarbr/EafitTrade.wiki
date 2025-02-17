@@ -254,5 +254,6 @@ EAFIT TRADE is a web-based platform, meaning it must be fully responsive for bot
 </details>
 </details>
 
-### See Backlog: 
+### See Backlog: [Proyecto EAFIT TRADE en GitHub](https://github.com/users/camiloarbr/projects/1)
+
 
