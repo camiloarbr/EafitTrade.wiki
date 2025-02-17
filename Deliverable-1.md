@@ -145,8 +145,7 @@ EAFIT TRADE is a web-based platform, meaning it must be fully responsive for bot
 # 4 Video
 
 # 5 Project management
-Weekly meetings: 
-### Weekly Team Updates
+### Weekly meetings: 
 
 <details>
 <summary>Week 1</summary>
@@ -254,4 +253,6 @@ Weekly meetings:
 
 </details>
 </details>
+
+### See Backlog: 
 
