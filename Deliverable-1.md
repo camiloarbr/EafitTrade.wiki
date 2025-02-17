@@ -146,4 +146,112 @@ EAFIT TRADE is a web-based platform, meaning it must be fully responsive for bot
 
 # 5 Project management
 Weekly meetings: 
+### Weekly Team Updates
+
+<details>
+<summary>Week 1</summary>
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week, we divided the work among everyone via WhatsApp, and I worked on the domain model.
+2. This week, I'm going to focus on managing GitHub and catching up on any pending tasks.
+3. My main obstacle is that I still don't know how to use Django, so I need to learn it.
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week, we divided the work among everyone via WhatsApp, and I worked on the product vision board and outlined 20 key requirements or features.
+2. This week, I'll be looking into how to manage relational tables in Django and figuring out how to integrate them correctly.
+3. The main obstacle is learning Django and understanding how to properly structure and handle relational tables.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week, we divided the work among everyone via WhatsApp, and I started working on Deliverable 1.
+2. This week, I'll be looking into how to manage relational tables in Django.
+3. I haven't learned to use Django yet, so that's something I have to work on.
+
+</details>
+</details>
+
+<details>
+<summary>Week 2</summary>
+
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1.  Last week we divided the requeriments specification and I did half of it
+2.  This week im going to advance in the proyect using the new knowledge i earned from the class workshop
+3.  With the class workshop all my doubts cleared, im prettty confident about the realization of sprint 1
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week, I created Sprint 1 in the backlog and divided the work among the team members
+2. This week, I am going to start coding the project.
+3. I'm having difficulties understanding some of the technologies we are trying to use.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week i worked on Deliverable 1   
+2. I will start working on indicator 3 of deliverable 1, and I will also look for tools that will facilitate the process of carrying out our project.
+3. I still having some difficulties with Django but with the workshop and some videos that I will watch, I know that I will solve it
+
+</details>
+</details>
+
+<details>
+<summary>Week 3</summary>
+
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. I did the domain model and the organization of the backlog
+2. Im going to search further about how to make the functionalities of the proyect
+3. All the work has been developing well
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. I completed sprint 1 of the project.
+2. I'm going to research how to use Tailwind CSS and APIs to enhance the user experience. 
+3. The Django REST Framework is challenging.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. I finished all the indicators for Deliverable 1; the only thing left is the video.
+2. I need to give Deliverable 1 a more visually appealing format to make it easier to convey the information, and I will start working on the front end of Sprint 1.  
+3. I have very little knowledge of Tailwind, but I know I will learn a lot once I start using it for the project.
+
+</details>
+</details>
 
