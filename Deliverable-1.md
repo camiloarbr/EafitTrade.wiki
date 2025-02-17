@@ -143,6 +143,7 @@ The team plans to gather feedback from students and potential users to improve t
 EAFIT TRADE is a web-based platform, meaning it must be fully responsive for both desktop and mobile devices. The latest versions of technologies like React, Tailwind CSS, Django REST Framework, and SQLite will be used to ensure security and maintainability. However, older versions may be retained to avoid excessive reprogramming. Project limitations in time and expertise will be considered, prioritizing essential features like product management, user authentication, and AI recommendations. Complex implementations outside the core functionality will only be addressed once the system's foundation is stable.
 
 # 4 Video
+[Deliverable 1 video link](https://www.youtube.com/watch?v=HtVFS5Ndbuw)
 
 # 5 Project management
 ### Weekly meetings: 
