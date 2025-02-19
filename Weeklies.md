@@ -2,6 +2,7 @@
 
 <details>
 <summary>Weekly 1</summary>
+Miercoles 29/01/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -37,7 +38,7 @@
 
 <details>
 <summary>Weekly 2</summary>
-
+Miercoles 05/02/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -73,7 +74,7 @@
 
 <details>
 <summary>Weekly 3</summary>
-
+Miercoles 12/02/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -109,7 +110,7 @@
 
 <details>
 <summary>Weekly 4</summary>
-
+Miercoles 19/02/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
