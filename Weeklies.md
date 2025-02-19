@@ -1,13 +1,16 @@
 ### Weekly Team Updates
 
-<details>
-<summary>Weekly 1</summary>
-**Miércoles 29/01/2025 9:00pm**
+</details>
 
-1. What did you do last week?  
-2. What will you do this week?  
-3. Are there any obstacles?  
-</details><details>
+<details>
+<summary>Weekly 2</summary>
+Miercoles 29/01/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
 
 <summary>Juan Manuel Zapata</summary>
 
