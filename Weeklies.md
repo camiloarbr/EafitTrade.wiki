@@ -3,8 +3,8 @@
 </details>
 
 <details>
-<summary>Weekly 2</summary>
-Miercoles 29/01/2025 9:00pm
+<summary>Weekly 1</summary>
+**Miercoles 29/01/2025 9:00pm**
 
 1. What did you do last week?
 2. What will you do this week?
