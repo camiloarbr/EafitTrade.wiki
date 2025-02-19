@@ -1,7 +1,7 @@
 ### Weekly Team Updates
 
 <details>
-<summary>Week 1</summary>
+<summary>Weekly 1</summary>
 
 1. What did you do last week?
 2. What will you do this week?
@@ -36,7 +36,7 @@
 </details>
 
 <details>
-<summary>Week 2</summary>
+<summary>Weekly 2</summary>
 
 
 1. What did you do last week?
@@ -72,7 +72,7 @@
 </details>
 
 <details>
-<summary>Week 3</summary>
+<summary>Weekly 3</summary>
 
 
 1. What did you do last week?
@@ -108,7 +108,7 @@
 </details>
 
 <details>
-<summary>Week 4</summary>
+<summary>Weekly 4</summary>
 
 
 1. What did you do last week?
@@ -144,7 +144,7 @@
 </details>
 
 <details>
-<summary>Week 5</summary>
+<summary>Weekly 5</summary>
 
 
 1. What did you do last week?
@@ -180,7 +180,7 @@
 </details>
 
 <details>
-<summary>Week 6</summary>
+<summary>Weekly 6</summary>
 
 
 1. What did you do last week?
@@ -216,7 +216,7 @@
 </details>
 
 <details>
-<summary>Week 7</summary>
+<summary>Weekly 7</summary>
 
 
 1. What did you do last week?
@@ -252,7 +252,7 @@
 </details>
 
 <details>
-<summary>Week 8</summary>
+<summary>Weekly 8</summary>
 
 
 1. What did you do last week?
@@ -288,7 +288,7 @@
 </details>
 
 <details>
-<summary>Week 9</summary>
+<summary>Weekly 9</summary>
 
 
 1. What did you do last week?
@@ -324,7 +324,7 @@
 </details>
 
 <details>
-<summary>Week 10</summary>
+<summary>Weekly 10</summary>
 
 
 1. What did you do last week?
@@ -360,7 +360,7 @@
 </details>
 
 <details>
-<summary>Week 11</summary>
+<summary>Weekly 11</summary>
 
 
 1. What did you do last week?
@@ -396,7 +396,7 @@
 </details>
 
 <details>
-<summary>Week 12</summary>
+<summary>Weekly 12</summary>
 
 
 1. What did you do last week?
@@ -424,7 +424,7 @@
 </details>
 
 <details>
-<summary>Week 13</summary>
+<summary>Weekly 13</summary>
 
 
 1. What did you do last week?
@@ -452,7 +452,7 @@
 </details>
 
 <details>
-<summary>Week 14</summary>
+<summary>Weekly 14</summary>
 
 
 1. What did you do last week?
@@ -478,7 +478,7 @@
 </details>
 
 <details>
-<summary>Week 15</summary>
+<summary>Weekly 15</summary>
 
 
 1. What did you do last week?
@@ -506,7 +506,7 @@
 </details>
 
 <details>
-<summary>Week 16</summary>
+<summary>Weekly 16</summary>
 
 
 1. What did you do last week?
