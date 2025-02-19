@@ -1,6 +1,6 @@
 # 🚀 EAFIT TRADE – The University Marketplace  
 
-👋 Hi! I'm Camilo, and together with my team, we’re building **EAFIT TRADE**, a platform designed to connect students and professors in a secure and efficient digital marketplace.  
+👋 Hi! I'm Juanma, and together with my team, we’re building **EAFIT TRADE**, a platform designed to connect students and professors in a secure and efficient digital marketplace.  
 
 ## 📢 The Problem  
 At university, we all need to buy and sell things—books, gadgets, clothes, accessories, even snacks and services. But finding what you need is a hassle. Either you rely on social media with no security, or you waste time and money searching outside campus.  
