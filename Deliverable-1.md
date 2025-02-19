@@ -149,7 +149,7 @@ EAFIT TRADE is a web-based platform, meaning it must be fully responsive for bot
 ### Weekly meetings: 
 
 <details>
-<summary>Week 1</summary>
+<summary>Weekly 1</summary>
 
 1. What did you do last week?
 2. What will you do this week?
@@ -184,7 +184,7 @@ EAFIT TRADE is a web-based platform, meaning it must be fully responsive for bot
 </details>
 
 <details>
-<summary>Week 2</summary>
+<summary>Weekly 2</summary>
 
 
 1. What did you do last week?
@@ -220,7 +220,7 @@ EAFIT TRADE is a web-based platform, meaning it must be fully responsive for bot
 </details>
 
 <details>
-<summary>Week 3</summary>
+<summary>Weekly 3</summary>
 
 
 1. What did you do last week?
