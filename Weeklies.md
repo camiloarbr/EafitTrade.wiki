@@ -122,9 +122,9 @@ Miercoles 19/02/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week i was working in the comment functionality and the creation of the elevator pitch
+2. This week we are going to present the advances in the project til now
+3. All the develompment has been goint smoothly
 
 </details>
 
