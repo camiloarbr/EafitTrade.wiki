@@ -28,7 +28,7 @@ The platform will incorporate the following technologies:
 
 - **Backend:** Django with Django REST Framework.
 - **Database:** SQLite.
-- **Frontend:** React with Tailwind CSS.
+- **Frontend:** Bootstrap 
 - **AI API:** Gemini for support and product recommendations.
 
 ### 1.3.2 Product Functions
