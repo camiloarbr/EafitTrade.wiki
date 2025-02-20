@@ -1,6 +1,6 @@
 # EAFIT TRADE: A University Marketplace
 
-Imagine a platform where students and professors at your university can buy and sell products easily and securely. Our application, EAFIT TRADE, is an online catalog where sellers can showcase their products, and buyers can find what they need.
+Imagine a web application where students and professors at your university can buy and sell products easily and securely. Our application, EAFIT TRADE, is an online catalog where sellers can showcase their products, and buyers can find what they need.
 
 But why is it so important to have an online marketplace within the university? The answer is simple: the university community is a captive and dynamic market with specific needs that are not always effectively met.
 
