@@ -140,9 +140,9 @@ Miercoles 19/02/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. I finished Deliverable 1 and started working a bit on the front end of the project 
+2. I will work on the functionalities assigned to me for Sprint 2 and will also start looking into what we need for Deliverable 2.
+3. With the help of the workshop and the things we have done, I have learned a lot and haven't had any problems so far.
 
 </details>
 </details>
