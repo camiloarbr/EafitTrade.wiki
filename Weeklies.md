@@ -131,9 +131,9 @@ Miercoles 19/02/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. Last week, I worked on the project, implementing the functionalities agreed upon in Sprint 1.
+2. This week, I am going to investigate how to implement an API for product search.
+3. The rest of the project is going to be more difficult because there are things I have never worked on before.
 
 </details>
 
