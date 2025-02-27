@@ -158,9 +158,9 @@ Miercoles 19/02/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week we had a reunion to select the functionalities for the second sprint.
+2. This week im going to advance in the functionalities i had in charge
+3. No, there arent any obstacles
 
 </details>
 
