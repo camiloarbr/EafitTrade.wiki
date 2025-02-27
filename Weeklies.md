@@ -4,7 +4,7 @@
 
 <details>
 <summary>Weekly 1</summary>
-Miercoles 29/01/2025 9:00pm
+Wednesday 29/01/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -41,7 +41,7 @@ Miercoles 29/01/2025 9:00pm
 
 <details>
 <summary>Weekly 2</summary>
-Miercoles 05/02/2025 9:00pm
+Wednesday 05/02/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -77,7 +77,7 @@ Miercoles 05/02/2025 9:00pm
 
 <details>
 <summary>Weekly 3</summary>
-Miercoles 12/02/2025 9:00pm
+Wednesday 12/02/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -113,7 +113,7 @@ Miercoles 12/02/2025 9:00pm
 
 <details>
 <summary>Weekly 4</summary>
-Miercoles 19/02/2025 9:00pm
+Wednesday 19/02/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -149,7 +149,7 @@ Miercoles 19/02/2025 9:00pm
 
 <details>
 <summary>Weekly 5</summary>
-
+Wednesday 26/02/2025
 
 1. What did you do last week?
 2. What will you do this week?
@@ -176,10 +176,9 @@ Miercoles 19/02/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
-
+1. Last week we had a reunion to select the functionalities for the second sprint Additionally, I finished the high-level diagram and worked independently on the functionalities of Sprint 2. 
+2. This week im going to advance in the functionalities i had in charge
+3. No, for now, everything is going well.
 </details>
 </details>
 
