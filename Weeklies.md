@@ -167,9 +167,9 @@ Wednesday 26/02/2025
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. Last week, we had a meeting to define the functionalities for the second sprint.
+2. This week, I'm going to work on the functionalities I'm responsible for.
+3. No, there aren't any obstacles.
 
 </details>
 
