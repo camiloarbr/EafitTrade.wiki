@@ -193,9 +193,9 @@ Wednesday 26/02/2025
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week i tried to advance in the functionalities but i couldn't.
+2. This week im foucusing in the progress of the project diagrams and i'll advance in the functionalities.
+3. The last week the main obstacles was the other subjects evaluations and lack of time.
 
 </details>
 
