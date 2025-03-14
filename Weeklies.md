@@ -220,7 +220,7 @@ Wednesday 05/03/2025 9:00pm
 
 <details>
 <summary>Weekly 7</summary>
-
+Wednesday 12/03/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -247,9 +247,9 @@ Wednesday 05/03/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. Last week, I worked a bit on the functionalities and took care of sketching the diagrams. 
+2. This week im going to work on the second delivery
+3. none 
 
 </details>
 </details>
