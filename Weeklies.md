@@ -229,9 +229,9 @@ Wednesday 05/03/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week i was working on the deployment diagram
+2. This week im going to work on the second delivery
+3. none
 
 </details>
 
