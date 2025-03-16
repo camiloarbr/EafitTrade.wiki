@@ -6,6 +6,7 @@
 ## 1.3. Data Model
 
 # 2. Mockups
+![image](https://github.com/user-attachments/assets/a53e332a-7641-4c40-8605-ed1a0fc6b382)
 
 # 3. Repository 
 
