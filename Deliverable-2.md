@@ -10,6 +10,7 @@ See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a5
 
 # 2. Mockups
 ![image](https://github.com/user-attachments/assets/a53e332a-7641-4c40-8605-ed1a0fc6b382)
+See the mokups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2eWU2M1JhY2drbDMxNGFQQ3lCSy9ORXpKeEVFNmVxby8yMTh3bldqRXQ0SnpoSFRiVzAzcmkzRFdrMlhUaDhHelVmY1dDTFMyTUNSaUFwUjY0TUxKSHVic3NMUXd6U3NDWjVTVStlOFl6VFJKQ2ZnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=732922237339).
 
 # 3. Repository 
 
