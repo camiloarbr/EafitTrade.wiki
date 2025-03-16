@@ -17,3 +17,145 @@ See the mockups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2e
 # 4. Video
 
 # 5. Project management 
+<details>
+<summary>Weekly 4</summary>
+Wednesday 19/02/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week i was working in the comment functionality and the creation of the elevator pitch
+2. This week we are going to present the advances in the project til now
+3. All the develompment has been going smoothly
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week, I worked on the project, implementing the functionalities agreed upon in Sprint 1.
+2. This week, I am going to investigate how to implement an API for product search.
+3. The rest of the project is going to be more difficult because there are things I have never worked on before.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. I finished Deliverable 1 and started working a bit on the front end of the project 
+2. I will work on the functionalities assigned to me for Sprint 2 and will also start looking into what we need for Deliverable 2.
+3. With the help of the workshop and the things we have done, I have learned a lot and haven't had any problems so far.
+
+</details>
+</details>
+
+<details>
+<summary>Weekly 5</summary>
+Wednesday 26/02/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week we had a reunion to select the functionalities for the second sprint.
+2. This week im going to advance in the functionalities i had in charge
+3. No, there arent any obstacles
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week, we had a meeting to define the functionalities for the second sprint.
+2. This week, I'm going to work on the functionalities I'm responsible for.
+3. No, there aren't any obstacles.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week we had a reunion to select the functionalities for the second sprint Additionally, I finished the high-level diagram and worked independently on the functionalities of Sprint 2. 
+2. This week im going to advance in the functionalities i had in charge
+3. No, for now, everything is going well.
+</details>
+</details>
+
+<details>
+<summary>Weekly 6</summary>
+Wednesday 05/03/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week i tried to advance in the functionalities but i couldn't.
+2. This week im foucusing in the progress of the project diagrams and i'll advance in the functionalities.
+3. The last week the main obstacles was the other subjects evaluations and lack of time.
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week I worked on the functionality in another repository.
+2. This week I'm going to implement the functionality I worked on.
+3. None.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week i tried to advance in the functionalities but i couldn't. 
+2. This week, I will refine the class diagrams and work on the functionalities that correspond to me. 
+3. The problems I have had are related to finding time to dedicate to coding. 
+
+</details>
+</details>
+
+<details>
+<summary>Weekly 7</summary>
+Wednesday 12/03/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week i was working on the deployment diagram
+2. This week im going to work on the second delivery
+3. none
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1.  
+2.  
+3.  
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week, I worked a bit on the functionalities and took care of sketching the diagrams. 
+2. This week im going to work on the second delivery
+3. none 
+
+</details>
+</details>
