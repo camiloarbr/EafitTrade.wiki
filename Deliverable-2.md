@@ -5,7 +5,6 @@
 ![image](https://github.com/user-attachments/assets/962f85f2-349b-44e8-a278-d9d1d94a747a)
 ## 1.3. Data Model
 ![image](https://github.com/user-attachments/assets/b5de4638-da75-4552-9fe2-bc60b0afcd5c)
-[![Data Model](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#)](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#)  
 
 # 2. Mockups
 ![image](https://github.com/user-attachments/assets/a53e332a-7641-4c40-8605-ed1a0fc6b382)
