@@ -4,3 +4,11 @@
 ## 1.2. Component Diagram 
 ![image](https://github.com/user-attachments/assets/962f85f2-349b-44e8-a278-d9d1d94a747a)
 ## 1.3. Data Model
+
+# 2. Mockups
+
+# 3. Repository 
+
+# 4. Video
+
+# 5. Project management 
