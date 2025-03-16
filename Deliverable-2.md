@@ -145,9 +145,9 @@ Wednesday 12/03/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. I started working on Sprint 2 last week.
+2. This week, my team and I are working on the features for Sprint 2.
+3. We've been facing time challenges.
 
 </details>
 
