@@ -9,6 +9,7 @@
 See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#).  
 
 # 2. Mockups
+![image](https://github.com/user-attachments/assets/fc3fc669-f173-4c24-a079-dd132a3de707)
 ![image](https://github.com/user-attachments/assets/1792a1b1-6997-4824-9350-7822550b13c6)
 See the mockups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2eWU2M1JhY2drbDMxNGFQQ3lCSy9ORXpKeEVFNmVxby8yMTh3bldqRXQ0SnpoSFRiVzAzcmkzRFdrMlhUaDhHelVmY1dDTFMyTUNSaUFwUjY0TUxKSHVic3RtM3NwQVJETS94U0JxdjdaYkkzSklBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=505228747197).
 
