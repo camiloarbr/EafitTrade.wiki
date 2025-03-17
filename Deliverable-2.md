@@ -10,7 +10,7 @@ See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a5
 
 # 2. Mockups
 ![image](https://github.com/user-attachments/assets/a53e332a-7641-4c40-8605-ed1a0fc6b382)
-See the mockups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2eWU2M1JhY2drbDMxNGFQQ3lCSy9ORXpKeEVFNmVxby8yMTh3bldqRXQ0SnpoSFRiVzAzcmkzRFdrMlhUaDhHelVmY1dDTFMyTUNSaUFwUjY0TUxKSHVic3NMUXd6U3NDWjVTVStlOFl6VFJKQ2ZnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=732922237339).
+See the mockups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2eWU2M1JhY2drbDMxNGFQQ3lCSy9ORXpKeEVFNmVxby8yMTh3bldqRXQ0SnpoSFRiVzAzcmkzRFdrMlhUaDhHelVmY1dDTFMyTUNSaUFwUjY0TUxKSHVic3RtM3NwQVJETS94U0JxdjdaYkkzSklBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=505228747197).
 
 # 3. Repository 
 See the code and the .txt [here](https://github.com/camiloarbr/EafitTrade).
