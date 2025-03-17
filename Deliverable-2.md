@@ -5,12 +5,11 @@
 ## 1.2. Component Diagram 
 ![image](https://github.com/user-attachments/assets/962f85f2-349b-44e8-a278-d9d1d94a747a)
 ## 1.3. Data Model
-
-![image](https://github.com/user-attachments/assets/1792a1b1-6997-4824-9350-7822550b13c6)
+![image](https://github.com/user-attachments/assets/527ee91d-7d63-45a3-9728-615b208cea02)
 See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#).  
 
 # 2. Mockups
-![image](https://github.com/user-attachments/assets/a53e332a-7641-4c40-8605-ed1a0fc6b382)
+![image](https://github.com/user-attachments/assets/1792a1b1-6997-4824-9350-7822550b13c6)
 See the mockups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2eWU2M1JhY2drbDMxNGFQQ3lCSy9ORXpKeEVFNmVxby8yMTh3bldqRXQ0SnpoSFRiVzAzcmkzRFdrMlhUaDhHelVmY1dDTFMyTUNSaUFwUjY0TUxKSHVic3RtM3NwQVJETS94U0JxdjdaYkkzSklBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=505228747197).
 
 # 3. Repository 
