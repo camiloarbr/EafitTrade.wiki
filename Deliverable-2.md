@@ -17,6 +17,7 @@ See the mockups [here](https://miro.com/welcomeonboard/RDRrZWVkZHZUZjlmME1sbjB2e
 See the code and the .txt [here](https://github.com/camiloarbr/EafitTrade).
 
 # 4. Video
+[Deliverable 2 video link](https://www.youtube.com/watch?v=GORrcqpuCTw)
 
 # 5. Project management 
 <details>
