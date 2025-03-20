@@ -3,7 +3,7 @@
 
 See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#).  
 
-![image](https://github.com/user-attachments/assets/fbaa6cbb-8b41-4cbd-9099-15310f636b85)
+![image](https://github.com/user-attachments/assets/e51fedde-1294-47ed-a181-04428ede4930)
 
 
 
