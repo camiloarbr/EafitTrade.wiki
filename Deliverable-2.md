@@ -1,6 +1,8 @@
 # 1. Architecture & Data  
 ## 1.1 Deployment Diagram  
 
+See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#).  
+
 ![image](https://github.com/user-attachments/assets/951fbe83-4ce4-445c-b7e5-b020f35b7808)
 
 
