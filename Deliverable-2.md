@@ -8,6 +8,9 @@
 ![image](https://github.com/user-attachments/assets/527ee91d-7d63-45a3-9728-615b208cea02)
 See the model [**here**](https://lucid.app/lucidchart/0a2799d8-cbc4-4502-8da1-a52bda2e3b4f/edit?invitationId=inv_2d3448d5-364e-4c64-a9b4-51105047e820&page=0_0#).  
 
+![image](https://github.com/user-attachments/assets/887da9f0-f4bb-42d6-918c-8d1de4ecf687)
+
+
 # 2. Mockups
 ![image](https://github.com/user-attachments/assets/fc3fc669-f173-4c24-a079-dd132a3de707)
 ![image](https://github.com/user-attachments/assets/1792a1b1-6997-4824-9350-7822550b13c6)
