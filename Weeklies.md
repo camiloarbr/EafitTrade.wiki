@@ -255,7 +255,7 @@ Wednesday 12/03/2025 9:00pm
 
 <details>
 <summary>Weekly 8</summary>
-
+Wednesday 19/03/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -282,9 +282,10 @@ Wednesday 12/03/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. Last week, I prepared the presentation for Deliverable 2. 
+2. Since we are a bit ahead regarding the next sprint, I will take this week to rest a bit from the project. 
+3. Last week we got some obstacles with the diagrams.
+
 
 </details>
 </details>
