@@ -264,9 +264,9 @@ Wednesday 12/03/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week i worked in the deliverable 2.
+2. This week im going to rest waiting for the next class.
+3. Last week we got some obstacles with the diagrams.
 
 </details>
 
