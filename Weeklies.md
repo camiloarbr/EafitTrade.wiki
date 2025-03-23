@@ -273,10 +273,9 @@ Wednesday 19/03/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
-
+1. Last week, I worked on the phone view.
+2. This week, I'm going to fix and rebuild some logic in the project.
+3. The phone view logic is problematic.
 </details>
 
 <details>
