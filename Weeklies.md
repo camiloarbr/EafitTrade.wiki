@@ -291,7 +291,7 @@ Wednesday 19/03/2025 9:00pm
 
 <details>
 <summary>Weekly 9</summary>
-
+Wednesday 26/03/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -318,9 +318,9 @@ Wednesday 19/03/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. Last week i rested
+2. This week im going to work on the workshop 3
+3. I have had many problems completing Workshop 3; it is a bit more complex to understand.
 
 </details>
 </details>
