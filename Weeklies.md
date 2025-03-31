@@ -300,9 +300,9 @@ Wednesday 19/03/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week i rested
+2. This week im going to work on the workshop 3
+3. I been having a lot of errors in the code so far
 
 </details>
 
