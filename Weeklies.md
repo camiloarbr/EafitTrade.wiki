@@ -336,9 +336,9 @@ Wednesday 26/03/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week I finished the workshop 3
+2. We are going to discuss about our brand identity, colors, slogan and logo.
+3. The problem is that if we want to change something about the brand identity, in the app the are a Lot of changes to do
 
 </details>
 
@@ -372,9 +372,9 @@ Wednesday 26/03/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. I corrected some diagrams from deliverable 2.
+2. This week i'm going to start looking for información to develop My funtionality for deliverable 3
+3. None
 
 </details>
 
