@@ -327,7 +327,7 @@ Wednesday 26/03/2025 9:00pm
 
 <details>
 <summary>Weekly 10</summary>
-
+Wednesday 02/04/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -354,16 +354,16 @@ Wednesday 26/03/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. Last week I finished the workshop 3
+2. We are going to discuss about our brand identity, colors, slogan and logo.
+3. Adapting the app to the newly envisioned identity is a very difficult task, and at this stage of the project, it is no longer very feasible.
 
 </details>
 </details>
 
 <details>
 <summary>Weekly 11</summary>
-
+Wednesday 09/04/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -390,9 +390,9 @@ Wednesday 26/03/2025 9:00pm
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1.  
-2.  
-3.  
+1. I didn’t work on the project this week. 
+2. I'm going to start working on deliverable 3.
+3. None
 
 </details>
 </details>
