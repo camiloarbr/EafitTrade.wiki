@@ -38,6 +38,187 @@ See the code [here](https://github.com/camiloarbr/EafitTrade).
 ## 5.1. Backlog
 See the backlog [here](https://github.com/users/camiloarbr/projects/1/views/8)
 ## 5.2. Weekly Meetings
+<details>
+<summary>Weekly 8</summary>
+Wednesday 19/03/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week i worked in the deliverable 2.
+2. This week im going to rest waiting for the next class.
+3. Last week we got some obstacles with the diagrams.
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week, I worked on the phone view.
+2. This week, I'm going to fix and rebuild some logic in the project.
+3. The phone view logic is problematic.
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week, I prepared the presentation for Deliverable 2. 
+2. Since we are a bit ahead regarding the next sprint, I will take this week to rest a bit from the project. 
+3. Last week we got some obstacles with the diagrams.
+
+
+</details>
+</details>
+
+<details>
+<summary>Weekly 9</summary>
+Wednesday 26/03/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week i rested
+2. This week im going to work on the workshop 3
+3. I been having a lot of errors in the code so far
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week i rested
+2. This week im going to work on the workshop 3
+3. I have had many problems completing Workshop 3; it is a bit more complex to understand.
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week i rested
+2. This week im going to work on the workshop 3
+3. I have had many problems completing Workshop 3; it is a bit more complex to understand.
+
+</details>
+</details>
+
+<details>
+<summary>Weekly 10</summary>
+Wednesday 02/04/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. Last week I finished the workshop 3
+2. We are going to discuss about our brand identity, colors, slogan and logo.
+3. The problem is that if we want to change something about the brand identity, in the app the are a Lot of changes to do
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. Last week I finished the workshop 3
+2. We are going to discuss about our brand identity, colors, slogan and logo.
+3. The problem is that if we want to change something about the brand identity, in the app the are a Lot of changes to do 
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. Last week I finished the workshop 3
+2. We are going to discuss about our brand identity, colors, slogan and logo.
+3. Adapting the app to the newly envisioned identity is a very difficult task, and at this stage of the project, it is no longer very feasible.
+
+</details>
+</details>
+
+<details>
+<summary>Weekly 11</summary>
+Wednesday 09/04/2025 9:00pm
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1. I corrected some diagrams from deliverable 2.
+2. This week i'm going to start looking for información to develop My funtionality for deliverable 3
+3. None
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1. I didn’t work on the project this week. 
+2. I'm going to start working on deliverable 3.
+3. None  
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. I didn’t work on the project this week. 
+2. I'm going to start working on deliverable 3.
+3. None
+
+</details>
+</details>
+
+<details>
+<summary>Weekly 12</summary>
+
+
+1. What did you do last week?
+2. What will you do this week?
+3. Are there any obstacles?
+
+<details>
+<summary>Juan Manuel Zapata</summary>
+
+1.  I developed My funtionality for this deliverable
+2.  Next week i'm going to wait for the class and then see what i need to do
+3.  None, the development went clean
+
+</details>
+
+<details>
+<summary>Camilo Arbeláez Restrepo</summary>
+
+1.  I developed My funtionality for this deliverable
+2.  Next week i'm going to wait for the class and then see what i need to do
+3.  None  
+
+</details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. I had to make progress regarding data analytics, so I created a ranking of the most visited sellers on the page.
+2. I will start working on deliverable 4.
+3. None
+
+</details>
+</details>
+
+<details>
 ## 5.3. Retrospective
 
 # 6. Sprint Review 
