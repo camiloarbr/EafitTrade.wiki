@@ -219,13 +219,13 @@ Wednesday 09/04/2025 9:00pm
 </details>
 
 ## 5.3. Retrospective
-What should we continue to do (best practices)?
+**What should we continue to do (best practices)?**
 We should continue distributing tasks the way we've been doing, with Camilo as the leader for programming activities, and Jesús and Juan Manuel handling design tasks.
 
-What should we start doing (process improvements)?
+**What should we start doing (process improvements)?**
 We should start meeting earlier before the deadlines to have more time to develop and to work during earlier hours.
 
-What should we stop doing (process problems and bottlenecks)?
+**What should we stop doing (process problems and bottlenecks)?**
 We should stop doing most of the development in the last week, as spreading it out would allow for a more harmonious development process and more time for improvements.
 
 # 6. Sprint Review 
