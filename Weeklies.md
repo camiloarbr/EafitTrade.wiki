@@ -423,6 +423,14 @@ Wednesday 09/04/2025 9:00pm
 
 </details>
 
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. I had to make progress regarding data analytics, so I created a ranking of the most visited sellers on the page.
+2. I will start working on deliverable 4.
+3. None
+
+</details>
 </details>
 
 <details>
