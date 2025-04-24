@@ -218,7 +218,6 @@ Wednesday 09/04/2025 9:00pm
 </details>
 </details>
 
-<details>
 ## 5.3. Retrospective
 
 # 6. Sprint Review 
