@@ -28,7 +28,7 @@
 ## Brand Slogan
 Tus productos favoritos más cerca que tu próxima clase.
 ## Integration into Product Interfaces
-![image](https://github.com/user-attachments/assets/6f7502ba-054e-400b-83d4-8a353d7ca286)
+![image](https://github.com/user-attachments/assets/600871b4-e8f1-40ed-a9ad-5a903953dfb6)
 
 # 3. Repository
 See the code [here](https://github.com/camiloarbr/EafitTrade).
