@@ -309,9 +309,9 @@ Wednesday 26/03/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. Last week i rested
+2. This week im going to work on the workshop 3
+3. I have had many problems completing Workshop 3; it is a bit more complex to understand.
 
 </details>
 
@@ -345,9 +345,9 @@ Wednesday 02/04/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. Last week I finished the workshop 3
+2. We are going to discuss about our brand identity, colors, slogan and logo.
+3. The problem is that if we want to change something about the brand identity, in the app the are a Lot of changes to do 
 
 </details>
 
@@ -381,9 +381,9 @@ Wednesday 09/04/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1. I didn’t work on the project this week. 
+2. I'm going to start working on deliverable 3.
+3. None  
 
 </details>
 
@@ -417,9 +417,9 @@ Wednesday 09/04/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1.  I developed My funtionality for this deliverable
+2.  Next week i'm going to wait for the class and then see what i need to do
+3.  None  
 
 </details>
 
