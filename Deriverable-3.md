@@ -24,3 +24,5 @@
 - Montserrat
 - Open Sans
 - Poppins
+## Brand Slogan
+Tus productos favoritos más cerca que tu próxima clase.
