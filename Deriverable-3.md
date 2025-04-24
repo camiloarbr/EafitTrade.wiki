@@ -16,7 +16,7 @@
 
 # 2.  Corporate Image
 ## Logo: 
-![image](https://github.com/user-attachments/assets/3d2bfe82-e6b6-42d7-9c04-b058602f55c1)
+![image](https://github.com/user-attachments/assets/3efdcc64-b9cb-4967-84c1-5f8033ce7dcd)
 ## Brand Identity Submission
 ![image](https://github.com/user-attachments/assets/6956d277-f58d-49cb-9bb1-3d5c2fc5beb1)
 ## Typography: 
