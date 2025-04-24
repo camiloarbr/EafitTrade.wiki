@@ -30,6 +30,12 @@ Tus productos favoritos más cerca que tu próxima clase.
 ## Integration into Product Interfaces
 
 # 3. Repository
-# 4. Video
-# 5. Project Management
 
+# 4. Video
+
+# 5. Project Management
+## 5.1. Backlog
+## 5.2. Weekly Meetings
+## 5.3. Retrospective
+
+# 6. Sprint Review 
