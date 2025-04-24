@@ -15,6 +15,9 @@
 ![image](https://github.com/user-attachments/assets/7e461b0d-924a-4e27-99c0-3f27e57a69c4)
 
 # 2.  Corporate Image
+## Logo: 
 ## Brand Identity Submission
 ![image](https://github.com/user-attachments/assets/6956d277-f58d-49cb-9bb1-3d5c2fc5beb1)
 ## Typography: 
+- sans-serif moderno
+- Roboto 
