@@ -229,4 +229,3 @@ We should start meeting earlier before the deadlines to have more time to develo
 **What should we stop doing (process problems and bottlenecks)?**
 We should stop doing most of the development in the last week, as spreading it out would allow for a more harmonious development process and more time for improvements.
 
-# 6. Sprint Review 
