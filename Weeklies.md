@@ -408,9 +408,9 @@ Wednesday 09/04/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1.  I developed My funtionality for this deliverable
+2.  Next week i'm going to wait for the class and then see what i need to do
+3.  None, the development went clean
 
 </details>
 
