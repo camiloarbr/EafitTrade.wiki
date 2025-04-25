@@ -34,6 +34,7 @@ Tus productos favoritos más cerca que tu próxima clase.
 See the code [here](https://github.com/camiloarbr/EafitTrade).
 
 # 4. Video
+[Deliverable 3 Video](https://www.youtube.com/watch?v=xLJ9XijhTTw)
 
 # 5. Project Management
 ## 5.1. Backlog
