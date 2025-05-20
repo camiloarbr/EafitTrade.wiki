@@ -33,6 +33,7 @@
 ![image](https://github.com/user-attachments/assets/560bb636-c435-48b2-9ff0-443afb7237b0)
 
 ## 2.2 Implementation View
+![image](https://github.com/user-attachments/assets/b800f458-9ebe-412e-8a0d-d11f05a50148)
 
 ## 2.3 Data model
 
