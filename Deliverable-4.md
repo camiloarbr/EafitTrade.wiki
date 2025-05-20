@@ -1,32 +1,31 @@
 # 1. Project requirements
 
-| Requirement identifier | Requirement Description                        | Developed (Yes / No) | Sprint |
-|------------------------|-----------------------------------------------|-----------------------|--------|
-| FN-3                   | Add Products                                  | Yes                   | 1      |
-| FN-4                   | Edit Products                                 | Yes                   | 1      |
-| FN-5                   | Delete Products                               | Yes                   | 1      |
-| FN-7                   | Register User                                 | Yes                   | 1      |
-| FN-8                   | Login User                                    | Yes                   | 1      |
-| FN-11                  | Leave Review                                  | Yes                   | 1      |
-| FN-12                  | Rate Products                                 | Yes                   | 1      |
-| FN-13                  | Save Favorites                                | Yes                   | 1      |
-| FN-1                   | Create Profile                                | Yes                   | 2      |
-| FN-2                   | Edit Profile                                  | Yes                   | 2      |
-| FN-6                   | Search Products                               | Yes                   | 2      |
-| FN-9                   | Filter Products                               | Yes                   | 2      |
-| FN-10                  | Display Profiles                              | Yes                   | 2      |
-| FN-14                  | Display most seen profiles                    | Yes                   | 3      |
-| FN-15                  | Intelligent Chatbot Search Integration        | Yes                   | 3      |
-| FN-16                  | Contact Sellers                               | Yes                   | 3      |
-| FN-17                  | Display public visits                         | Yes                   | 3      |
-| NFR-01                 | Authentication Security                       | Yes                   | 4      |
-| NFR-02                 | Form Validation                               | Yes                   | 4      |
-| NFR-03                 | CSRF Protection                               | Yes                   | 4      |
-| NFR-04                 | Session Management                            | Yes                   | 4      |
-| NFR-05                 | File Upload Security                          | Yes                   | 4      |
-| NFR-06                 | Responsive Design                             | Yes                   | 4      |
-| NFR-07                 | User Feedback                                 | Yes                   | 4      |
-| NFR-08                 | Static File Management                        | Yes                   | 4      |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint
+-- | -- | -- | --
+FN-3 – Add Products | The system shall provide the user with the ability to list products or services with a name, price, description, and images. | Yes | 1
+FN-4 – Edit Products | The system shall provide the user with the ability to modify the details of listed products. | Yes | 1
+FN-5 – Delete Products | The system shall provide the user with the ability to remove products when they are no longer available. | Yes | 1
+FN-7 – Register User | The system should provide the user with the ability to register in the application as a student, professor, or staff member. | Yes | 1
+FN-8 – Login User | The system should provide the user with the ability to access the application via institutional email or social media. | Yes | 1
+FN-11 – Leave Review | The system should provide the user with the ability to leave reviews on products. | Yes | 1
+FN-12 – Rate Products | The system should provide the user with the ability to rate products using a star rating system. | Yes | 1
+FN-13 – Save Favorites | The system could provide the user with the ability to save products to a favorites list for easy access later. | Yes | 1
+FN-1 – Create Profile | The system shall provide the user with the ability to create a profile with name, image, slogan, description and schedule. | Yes | 2
+FN-2 – Edit Profile | The system shall provide the user with the ability to edit their profile and save the changes. | Yes | 2
+FN-6 – Search Products | The system shall provide the user with the ability to search for products or services using tittle. | Yes | 2
+FN-9 – Filter Products | The system should provide the user with the ability to filter products by category and price. | Yes | 2
+FN-10 – Display Profiles | The system should provide the user with the ability to display their profile page with information and listed products (if applicable). | Yes | 2
+FN-14 – Display Most Seen Profiles | The system could provide the user with the ability to view a top of the most visited seller profiles. | Yes | 3
+FN-15 – Intelligent Chatbot Search Integration | The system could provide the user with the ability to search for products using a chatbot that interprets natural language queries. | Yes | 3
+FN-16 – Contact Sellers | The system could provide users with the ability to contact sellers directly through the app using WhatsApp. | Yes | 3
+FN-17 – Display Public Visits | The system could provide the user with the ability to view the number of views a seller's profile has had. | Yes | 3
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 # 2 System design
 ## 2.1 Deployment View
