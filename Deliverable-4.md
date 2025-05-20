@@ -49,3 +49,11 @@ See the backlog [here](https://github.com/users/camiloarbr/projects/1/views/8)
 ## 6.2 Weekly Meetings
 
 ## 6.3 Retrospective
+**What should we continue doing (best practices)?**
+We should continue distributing tasks as we have been doing, with Camilo as the leader of the programming activities, and Jesús and Juan Manuel in charge of design tasks — this was what worked best for us throughout the project.
+
+**What should we start doing (process improvements)?**
+We should start meeting earlier before deadlines to have more time to develop and to work during earlier hours. This was something that affected us throughout the project, and I believe we could have improved the planning for each sprint.
+
+**What should we stop doing (process problems and bottlenecks)?**
+We slightly improved the timing for code development, but this time we were delayed with the deliverable, so we need to stop procrastinating in these areas to avoid having to rush everything at the end.
