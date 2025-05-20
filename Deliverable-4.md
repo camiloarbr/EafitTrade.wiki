@@ -59,6 +59,7 @@
 See the code [here](https://github.com/camiloarbr/EafitTrade).
 
 # 5. Video
+[Deliverable 4 Video](https://www.youtube.com/watch?v=DQa65iu7tsA)
 
 # 6. Project Management 
 ## 6.1 Backlog
