@@ -41,7 +41,18 @@
 ## 2.3 Data model
 ![image](https://github.com/user-attachments/assets/bd2b94e6-e69d-4d8e-a123-d52b926ac03e)
 
-# 3. Usability analysis 
+# 3. Usability analysis
+
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+|------------------------|-----------------------------|----------------------------------------|
+| Al crear un perfil de vendedor, no aparecen mensajes de ayuda o confirmación. | Añadir mensajes claros de ayuda y confirmación en todos los formularios. | Yes |
+| Al editar el perfil del vendedor, no se podía agregar o modificar el número de teléfono si no se había puesto inicialmente. | Permitir la edición completa de los campos, incluyendo el número de teléfono. | Yes |
+| El calendario en el formulario de perfil no era amigable y su interfaz era poco clara. | Mejorar la interfaz del selector de fecha para que sea más intuitiva y legible. | Yes |
+| El botón de búsqueda inteligente solo permitía clic en el texto y no en toda el área azul. | Ampliar la zona activa del botón para que toda el área azul sea clickeable. | Yes |
+| En los perfiles públicos de vendedores, el fondo cambia a azul al pasar el mouse, pero en el perfil privado se queda azul. | Hacer que el perfil privado tenga el mismo efecto de cambio de color al pasar el mouse. | Yes |
+| El calendario permitía seleccionar cualquier hora. | Restringir el horario del calendario de 6:00 a.m. a 10:00 p.m. únicamente. | Yes |
+| Los comentarios mostraban la hora junto con la fecha, y no seguían la zona horaria de Colombia. | Ajustar formato para mostrar solo día, mes y año, y configurar a UTC -5 (Colombia). | Yes |
+ 
 
 # 4. Repository
 See the code [here](https://github.com/camiloarbr/EafitTrade).
