@@ -36,6 +36,7 @@
 ![image](https://github.com/user-attachments/assets/b800f458-9ebe-412e-8a0d-d11f05a50148)
 
 ## 2.3 Data model
+![image](https://github.com/user-attachments/assets/bd2b94e6-e69d-4d8e-a123-d52b926ac03e)
 
 # 3. Usability analysis 
 
