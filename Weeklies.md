@@ -546,5 +546,3 @@ Wednesday 14/05/2025 9:00pm
 
 </details>
 </details>
-
-<details>
