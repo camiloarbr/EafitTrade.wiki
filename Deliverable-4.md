@@ -45,13 +45,14 @@
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |------------------------|-----------------------------|----------------------------------------|
-| Al crear un perfil de vendedor, no aparecen mensajes de ayuda o confirmación. | Añadir mensajes claros de ayuda y confirmación en todos los formularios. | Yes |
-| Al editar el perfil del vendedor, no se podía agregar o modificar el número de teléfono si no se había puesto inicialmente. | Permitir la edición completa de los campos, incluyendo el número de teléfono. | Yes |
-| El calendario en el formulario de perfil no era amigable y su interfaz era poco clara. | Mejorar la interfaz del selector de fecha para que sea más intuitiva y legible. | Yes |
-| El botón de búsqueda inteligente solo permitía clic en el texto y no en toda el área azul. | Ampliar la zona activa del botón para que toda el área azul sea clickeable. | Yes |
-| En los perfiles públicos de vendedores, el fondo cambia a azul al pasar el mouse, pero en el perfil privado se queda azul. | Hacer que el perfil privado tenga el mismo efecto de cambio de color al pasar el mouse. | Yes |
-| El calendario permitía seleccionar cualquier hora. | Restringir el horario del calendario de 6:00 a.m. a 10:00 p.m. únicamente. | Yes |
-| Los comentarios mostraban la hora junto con la fecha, y no seguían la zona horaria de Colombia. | Ajustar formato para mostrar solo día, mes y año, y configurar a UTC -5 (Colombia). | Yes |
+| When creating a seller profile, there were no help or confirmation messages. | Add clear help and confirmation messages in all forms. | Yes |
+| When editing the seller profile, it was not possible to add or update the phone number if it was not entered initially. | Allow full editing of fields, including the phone number. | Yes |
+| The date picker in the profile form was not user-friendly and had poor interface design. | Improve the date picker interface to be more intuitive and readable. | Yes |
+| The smart search button only responded when clicking on the text, not the entire blue area. | Expand the clickable area so the entire blue section is active. | Yes |
+| In public seller profiles, the background changes to blue on hover, but the private profile stayed blue by default. | Apply the same hover effect to private profiles. | Yes |
+| The calendar allowed selecting any hour. | Restrict the time selection to only between 6:00 a.m. and 10:00 p.m. | Yes |
+| Comments displayed the time along with the date, and did not follow Colombia's time zone. | Format to show only day, month, and year, and set time zone to UTC -5 (Colombia). | Yes |
+
  
 
 # 4. Repository
