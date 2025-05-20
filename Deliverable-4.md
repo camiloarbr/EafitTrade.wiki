@@ -19,6 +19,17 @@
 | FN-16 – Contact Sellers                    | The system could provide users with the ability to contact sellers directly through the app using WhatsApp.      | Yes                   | 3      |
 | FN-17 – Display Public Visits              | The system could provide the user with the ability to view the number of views a seller's profile has had.       | Yes                   | 3      |
 
+| Requirement Identifier | Requirement Description                                                                                         | Developed (Yes / No) | Sprint |
+|------------------------|------------------------------------------------------------------------------------------------------------------|-----------------------|--------|
+| NFR-01 – Authentication Security       | The system shall authenticate users before allowing access to protected features such as profile creation and product management.         | Yes                   | 4      |
+| NFR-02 – Form Validation               | The system shall validate all user inputs on both client and server sides to ensure data integrity.                                       | Yes                   | 4      |
+| NFR-03 – CSRF Protection               | The system shall protect against Cross-Site Request Forgery attacks by implementing secure token validation for all forms.                | Yes                   | 4      |
+| NFR-04 – Session Management            | The system shall maintain secure user sessions with encrypted cookies and proper session storage.                                         | Yes                   | 4      |
+| NFR-05 – File Upload Security          | The system shall handle image uploads securely by validating file types and storing them in a protected media directory.                  | Yes                   | 4      |
+| NFR-06 – Responsive Design             | The system shall provide a responsive interface that adapts to different screen sizes and devices.                                        | Yes                   | 4      |
+| NFR-07 – User Feedback                 | The system shall provide immediate feedback to users through status messages for all major actions.                                       | Yes                   | 4      |
+| NFR-08 – Static File Management        | The system shall serve static files efficiently using whitenoise for optimal performance.                                                 | Yes                   | 4      |
+
 
 # 2 System design
 ## 2.1 Deployment View
