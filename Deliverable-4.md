@@ -36,7 +36,7 @@
 ![image](https://github.com/user-attachments/assets/560bb636-c435-48b2-9ff0-443afb7237b0)
 
 ## 2.2 Implementation View
-![image](https://github.com/user-attachments/assets/82846cb4-1f6b-4fe5-95ca-f91f81492355)
+![Componentes drawio](https://github.com/user-attachments/assets/37a34d63-de2f-4148-b851-8197c794a4f5)
 
 ## 2.3 Data model
 ![image](https://github.com/user-attachments/assets/bd2b94e6-e69d-4d8e-a123-d52b926ac03e)
