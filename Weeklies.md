@@ -399,7 +399,7 @@ Wednesday 09/04/2025 9:00pm
 
 <details>
 <summary>Weekly 12</summary>
-
+Wednesday 23/04/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -435,7 +435,7 @@ Wednesday 09/04/2025 9:00pm
 
 <details>
 <summary>Weekly 13</summary>
-
+Wednesday 30/04/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -444,52 +444,36 @@ Wednesday 09/04/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. Last week, I paid attention in class and helped plan what we’ll do in Sprint 4. 
+2. This week, I’ll be working on Workshop 4.
+3. No obstacles at the moment.
+
 
 </details>
 
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
-2.  
-3.  
+1.  I participated in class last week and contributed ideas for Sprint 4 planning.
+2.  I’m going to focus on completing Workshop 4 this week.
+3.  I don’t have any blockers right now.
 
 </details>
 
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. I spent last week in class helping to brainstorm the Sprint 4 tasks.
+2. My goal this week is to work on and finish Workshop 4.
+3. There are no current issues affecting my work.
+
+
+</details>
 </details>
 
 <details>
 <summary>Weekly 14</summary>
-
-
-1. What did you do last week?
-2. What will you do this week?
-3. Are there any obstacles?
-
-<details>
-<summary>Juan Manuel Zapata</summary>
-
-1.  
-2.  
-3.  
-
-</details>
-
-<details>
-<summary>Camilo Arbeláez Restrepo</summary>
-
-1.  
-2.  
-3.  
-
-</details>
-
-<details>
-<summary>Weekly 15</summary>
-
+Wednesday 07/05/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -498,26 +482,36 @@ Wednesday 09/04/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. 
+2. 
+3. 
+
 
 </details>
 
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
+1. 
 2.  
 3.  
 
 </details>
 
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. 
+2. 
+3.
+
+
+</details>
 </details>
 
 <details>
-<summary>Weekly 16</summary>
-
+<summary>Weekly 14</summary>
+Wednesday 14/05/2025 9:00pm
 
 1. What did you do last week?
 2. What will you do this week?
@@ -526,17 +520,31 @@ Wednesday 09/04/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1.  
-2.  
-3.  
+1. 
+2. 
+3. 
+
 
 </details>
 
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1.  
+1. 
 2.  
 3.  
 
 </details>
+
+<details>
+<summary>Jesús David Gómez Ávila</summary>
+
+1. 
+2. 
+3.
+
+
+</details>
+</details>
+
+<details>
