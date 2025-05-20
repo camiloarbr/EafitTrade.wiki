@@ -44,6 +44,7 @@ See the code [here](https://github.com/camiloarbr/EafitTrade).
 
 # 6. Project Management 
 ## 6.1 Backlog
+See the backlog [here](https://github.com/users/camiloarbr/projects/1/views/8)
 
 ## 6.2 Weekly Meetings
 
