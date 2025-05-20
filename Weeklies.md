@@ -482,9 +482,9 @@ Wednesday 07/05/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1. 
-2. 
-3. 
+1. I worked on Workshop 4 last week.
+2. I’ll apply what I learned from Workshop 4 in Sprint 4.
+3. No issues at the moment.
 
 
 </details>
@@ -492,25 +492,25 @@ Wednesday 07/05/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1. 
-2.  
-3.  
+1. Last week, I completed the tasks from Workshop 4.
+2. This week, I plan to use the knowledge from the workshop in Sprint 4.
+3. I don’t have any obstacles for now.
 
 </details>
 
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1. 
-2. 
-3.
+1. I focused on Workshop 4 during the past week.
+2. I’m going to implement what I learned in Sprint 4.
+3. No blockers to report.
 
 
 </details>
 </details>
 
 <details>
-<summary>Weekly 14</summary>
+<summary>Weekly 15</summary>
 Wednesday 14/05/2025 9:00pm
 
 1. What did you do last week?
@@ -520,9 +520,9 @@ Wednesday 14/05/2025 9:00pm
 <details>
 <summary>Juan Manuel Zapata</summary>
 
-1. 
-2. 
-3. 
+1. I finished Workshop 4, implemented it in our project, and prepared my part of the presentation.
+2. I’ll be finishing Sprint 4 this week.
+3. We had a lot of issues when applying Workshop 4 to our project — the server kept failing.
 
 
 </details>
@@ -530,19 +530,19 @@ Wednesday 14/05/2025 9:00pm
 <details>
 <summary>Camilo Arbeláez Restrepo</summary>
 
-1. 
-2.  
-3.  
+1. Last week, I completed Workshop 4, integrated it into the project, and got my presentation section ready.
+2. This week, I plan to wrap up Sprint 4.
+3. We faced several problems while implementing the workshop; the server caused many errors.
+
 
 </details>
 
 <details>
 <summary>Jesús David Gómez Ávila</summary>
 
-1. 
-2. 
-3.
-
+1. I wrapped up Workshop 4, applied it to our project, and worked on my part of the presentation.
+2. I aim to complete Sprint 4 by the end of this week.
+3. We ran into multiple difficulties with the server when trying to use the workshop content in our project.
 
 </details>
 </details>
