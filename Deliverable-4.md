@@ -164,7 +164,6 @@ Wednesday 14/05/2025 9:00pm
 </details>
 </details>
 
-<details>
 ## 6.3 Retrospective
 **What should we continue doing (best practices)?**
 We should continue distributing tasks as we have been doing, with Camilo as the leader of the programming activities, and Jesús and Juan Manuel in charge of design tasks — this was what worked best for us throughout the project.
